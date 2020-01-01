@@ -12,5 +12,8 @@ Two methods should be of interest here:
 1. [_**test**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/test)
 2. [_**match**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String/match)
 
+🔖 It should be clarified that _**match**_ is a String method and not a RegExp.
+
+
 
 STILL IN WORK!

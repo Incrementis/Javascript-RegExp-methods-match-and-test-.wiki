@@ -10,10 +10,13 @@ With the help of [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScrip
 
 Two methods should be of interest here:
 1. [_**test**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/test)
-2. [_**match**_](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String/match)
+2. [_**match**_](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/match)
 
 🔖 It should be clarified that _**match**_ is a String method and not a RegExp.
 
+The big difference between the two methods is that _**test**_ prints a Boolean value to check for a match, while _**match**_ prints an array or null if it is used.
+
+An optional approach 
 
 
 STILL IN WORK!

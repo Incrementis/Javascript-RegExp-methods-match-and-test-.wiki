@@ -14,9 +14,28 @@ Two methods should be of interest here:
 
 🔖 It should be clarified that _**match**_ is a String method and not a RegExp.
 
-The big difference between the two methods is that _**test**_ prints a Boolean value to check for a match, while _**match**_ prints an array or null if it is used.
+The big difference between the two methods should be that _**test**_ prints a Boolean value to check for a match, while _**match**_ should print an array or null if it is used.
 
-An optional approach 
+An example follows for both cases:
 
+```javascript
+var myString = "Hello World!";
+var myRegExp = new RegExp("Hello");
+
+//---test---//
+
+// Searches for a match with the word "Hello" within "Hello World"
+var result = myRegExp.test(myString);
+// Outputs: true
+console.log(result);
+
+
+//---match---//
+
+// Searches for a match with the word "Hello" within "Hello World"
+result = myString.match(myRegExp);
+// Outputs: ["Hello", index: 0, input: "Hello World!", groups: undefined]
+console.log(result);
+```
 
 STILL IN WORK!

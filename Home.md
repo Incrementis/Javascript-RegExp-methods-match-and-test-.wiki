@@ -6,4 +6,7 @@
 [NEXT PROJECT  :arrow_forward: ](#)
 ***
 
+With the help of [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp)constructor, regular expressions should be possible to use.
+
+
 STILL IN WORK!

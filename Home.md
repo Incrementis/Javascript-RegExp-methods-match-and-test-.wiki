@@ -38,4 +38,16 @@ result = myString.match(myRegExp);
 console.log(result);
 ```
 
+The output for the method _**match**_ should be read as follows:
+* _**"Hello"**_ should be the match
+* _**index**_ should be the position where the match was found
+* _**input**_ should be the text in which the search was done
+
+Personal Note :wink::
+```
+For this mini project a research for the output element "groups" was not needed, 
+but there should be a link which could contain more information found in 
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions/Groups_and_Ranges
+```
+
 STILL IN WORK!

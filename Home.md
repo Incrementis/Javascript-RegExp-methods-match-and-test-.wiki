@@ -50,4 +50,6 @@ but there should be a link which could contain more information found in
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions/Groups_and_Ranges
 ```
 
+TODO: Flags
+
 STILL IN WORK!

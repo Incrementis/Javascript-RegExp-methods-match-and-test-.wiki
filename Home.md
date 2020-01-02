@@ -49,7 +49,39 @@ For this mini project a research for the output element "groups" was not needed,
 but there should be a link which could contain more information found in 
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions/Groups_and_Ranges
 ```
+Also RegExp should give the opportunity to set flags.
+Flags could be used to adavnce the search.
 
-TODO: Flags
+An example follows:
+```javascript
+var myString = "Hello World! Hello Person!";
+var myRegExp = new RegExp("Hello", "g");
+
+//---test---//
+
+// Searches globaly for all matches 
+// with the word "Hello" within "Hello World! Hello Person!"
+var result = myRegExp.test(myString);
+// Outputs: true
+console.log(result);
+
+
+//---match---//
+
+// Searches globaly for all matches 
+// with the word "Hello" within "Hello World! Hello Person!"
+result = myString.match(myRegExp);
+// Outputs: ["Hello", "Hello"]
+console.log(result);
+``` 
+
+There should be a lot more flags, but only two should be relevant in this mini project to keep things simple.
+These two would be:
+* _**g**_ should mean global search. It should look for all matches in the entire string and store them in an array.
+
+* _**i**_ should mean search without taking upper and lower case into account. It should look for the first match and store it in an array.
+
+
+## Content
 
 STILL IN WORK!

@@ -84,4 +84,13 @@ These two would be:
 
 ## Content
 
+The user interaction part could look like the content as seen below by starting "**index.html**" in a web browser and interacting with its features.
+
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-RegExp-methods-match-and-test-/blob/master/wiki_images/Figure1.gif)
+
+
+TODO: Explanation
+
+To use the project just download the files and execute "_**index.html**_". Note that all files(folder "_**wiki_images**_" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
+
 STILL IN WORK!

@@ -95,17 +95,17 @@ The user interaction part could look like the content as seen below by starting 
 * The area "_Used tokens_" would show the user given tokens which are triggered by pressing the buttons found in the "_RegEx token_" area
 
 * 🅱️ utton "_Literal string_"
-* 🅱️ utton "_Literal string_"
-* 🅱️ utton "_Literal string_"
-* 🅱️ utton "_Literal string_"
-* 🅱️ utton "_Literal string_"
-* 🅱️ utton "_Literal string_"
-* 🅱️ utton "_Literal string_"
-* 🅱️ utton "_Literal string_"
-* 🅱️ utton "_Literal string_"
+* 🅱️ utton "_Or_"
+* 🅱️ utton "_Wildcard character_"
+* 🅱️ utton "_Character line up OPEN_"
+* 🅱️ utton "_Character line up CLOSE_"
+* 🅱️ utton "_Range of letters/numbers_"
+* 🅱️ utton "_Not/Negate_"
+* 🅱️ utton "_One or more times_"
+* 🅱️ utton "_Zero or more times_"
 
-* 🅱️ utton "_Literal string_"
-* 🅱️ utton "_Literal string_"
+* 🅱️ utton "_DELETE ALL_"
+* 🅱️ utton "_START_"
 
  
 TODO: Explanation

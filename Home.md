@@ -101,18 +101,18 @@ The user interaction part could look like the content as seen below by starting 
 
 * The area "_Used tokens_" would show the user given tokens which are triggered by pressing the buttons found in the "_RegEx token_" area.
 
-* 🅱️ utton "_Literal string_" would output _**ltrStr**_ when used.
-* 🅱️ utton "_Or_" would output _**|**_ when used.
-* 🅱️ utton "_Wildcard character_" would output _**.**_ when used.
-* 🅱️ utton "_Character line up OPEN_" would output _**[**_ when used.
-* 🅱️ utton "_Character line up CLOSE_" would output _**]**_ when used.
-* 🅱️ utton "_Range of letters/numbers_" would output _**-**_ when used.
-* 🅱️ utton "_Not/Negate_" would output _**^**_ when used.
-* 🅱️ utton "_One or more times_" would output _**+**_ when used.
-* 🅱️ utton "_Zero or more times_" would output **_*_** when used.
+* 🅱️ utton "_Literal string_" would output _**ltrStr**_ when pressed.
+* 🅱️ utton "_Or_" would output _**|**_ when pressed.
+* 🅱️ utton "_Wildcard character_" would output _**.**_ when pressed.
+* 🅱️ utton "_Character line up OPEN_" would output _**[**_ when pressed.
+* 🅱️ utton "_Character line up CLOSE_" would output _**]**_ when pressed.
+* 🅱️ utton "_Range of letters/numbers_" would output _**-**_ when pressed.
+* 🅱️ utton "_Not/Negate_" would output _**^**_ when pressed.
+* 🅱️ utton "_One or more times_" would output _**+**_ when pressed.
+* 🅱️ utton "_Zero or more times_" would output **_*_** when pressed.
 
-* 🅱️ utton "_DELETE ALL_" 
-* 🅱️ utton "_START_"
+* 🅱️ utton "_DELETE ALL_" would reload the page and thus would delete all changes made when pressed.
+* 🅱️ utton "_START_" would check whether the user token matches the system solution, which depends on the selected regular expression.
 
  
 TODO: Explanation and table with solutions.

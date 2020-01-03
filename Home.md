@@ -95,27 +95,27 @@ The user interaction part could look like the content as seen below by starting 
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-RegExp-methods-match-and-test-/blob/master/wiki_images/Figure1.gif)
 
-* Dropdown box "_Search for:_" should contain a variety of possible regular expressions
+* Dropdown box "_Search for:_" should contain a variety of possible regular expressions.
 
 * Dropdown box "_Use flag(s)_" should contain four flag options. These would be "_none_","_g_", "_i_" and "_ig_".
 
-* The area "_Used tokens_" would show the user given tokens which are triggered by pressing the buttons found in the "_RegEx token_" area
+* The area "_Used tokens_" would show the user given tokens which are triggered by pressing the buttons found in the "_RegEx token_" area.
 
-* 🅱️ utton "_Literal string_" should be used
-* 🅱️ utton "_Or_"
-* 🅱️ utton "_Wildcard character_"
-* 🅱️ utton "_Character line up OPEN_"
-* 🅱️ utton "_Character line up CLOSE_"
-* 🅱️ utton "_Range of letters/numbers_"
-* 🅱️ utton "_Not/Negate_"
-* 🅱️ utton "_One or more times_"
-* 🅱️ utton "_Zero or more times_"
+* 🅱️ utton "_Literal string_" would output _**ltrStr**_ when used.
+* 🅱️ utton "_Or_" would output _**|**_ when used.
+* 🅱️ utton "_Wildcard character_" would output _**.**_ when used.
+* 🅱️ utton "_Character line up OPEN_" would output _**[**_ when used.
+* 🅱️ utton "_Character line up CLOSE_" would output _**]**_ when used.
+* 🅱️ utton "_Range of letters/numbers_" would output _**-**_ when used.
+* 🅱️ utton "_Not/Negate_" would output _**^**_ when used.
+* 🅱️ utton "_One or more times_" would output _**+**_ when used.
+* 🅱️ utton "_Zero or more times_" would output **_*_** when used.
 
-* 🅱️ utton "_DELETE ALL_"
+* 🅱️ utton "_DELETE ALL_" 
 * 🅱️ utton "_START_"
 
  
-TODO: Explanation
+TODO: Explanation and table with solutions.
 
 
 To use the project just download the files and execute "_**index.html**_". Note that all files(folder "_**wiki_images**_" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.

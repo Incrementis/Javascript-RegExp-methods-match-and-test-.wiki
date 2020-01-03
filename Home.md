@@ -88,7 +88,26 @@ The user interaction part could look like the content as seen below by starting 
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-RegExp-methods-match-and-test-/blob/master/wiki_images/Figure1.gif)
 
+* Dropdown box "_Search for:_" should contain a variety of possible regular expressions
 
+* Dropdown box "_Use flag(s)_" should contain four flag options. These would be "_none_","_g_", "_i_" and "_ig_".
+
+* The area "_Used tokens_" would show the user given tokens which are triggered by pressing the buttons found in the "_RegEx token_" area
+
+* 🅱️ utton "_Literal string_"
+* 🅱️ utton "_Literal string_"
+* 🅱️ utton "_Literal string_"
+* 🅱️ utton "_Literal string_"
+* 🅱️ utton "_Literal string_"
+* 🅱️ utton "_Literal string_"
+* 🅱️ utton "_Literal string_"
+* 🅱️ utton "_Literal string_"
+* 🅱️ utton "_Literal string_"
+
+* 🅱️ utton "_Literal string_"
+* 🅱️ utton "_Literal string_"
+
+ 
 TODO: Explanation
 
 To use the project just download the files and execute "_**index.html**_". Note that all files(folder "_**wiki_images**_" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.

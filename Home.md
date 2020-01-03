@@ -99,7 +99,7 @@ The user interaction part could look like the content as seen below by starting 
 
 * Dropdown box "_Use flag(s)_" should contain four flag options. These would be "_none_","_g_", "_i_" and "_ig_".
 
-* The area "_Used tokens_" would show the user given tokens which are triggered by pressing the buttons found in the "_RegEx token_" area.
+* "_Used tokens_" within area "_Recreate RegEx Code_" would show the user given tokens which are triggered by pressing the buttons found in the "_RegEx token_" area.
 
 * 🅱️ utton "_Literal string_" would output _**ltrStr**_ when pressed.
 * 🅱️ utton "_Or_" would output _**|**_ when pressed.
@@ -114,10 +114,7 @@ The user interaction part could look like the content as seen below by starting 
 * 🅱️ utton "_DELETE ALL_" would reload the page and thus would delete all changes made when pressed.
 * 🅱️ utton "_START_" would check whether the user token matches the system solution, which depends on the selected regular expression.
 
- 
-TODO: Explanation and table with solutions.
-
+* Area "_Result_" should contain the results of the methods _**match**_ and _**test**_.
+* Area "Text" should contain the text in which the search is done.
 
 To use the project just download the files and execute "_**index.html**_". Note that all files(folder "_**wiki_images**_" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
-
-STILL IN WORK!

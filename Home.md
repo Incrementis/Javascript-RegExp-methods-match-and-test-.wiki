@@ -5,6 +5,13 @@
 [:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-methods-split-and-join-/wiki)|
 [NEXT PROJECT  :arrow_forward: ](#)
 ***
+Personal Note :bowtie::
+```
+This entire mini project is not designed as a regular expression tutorial.
+Please, use the links in the footer to find out about regular expressions in Javascript.
+The project could then be used as a simple test for the newly acquired regular expressions skills.
+```
+
 
 With the help of [RegExp](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) constructor, regular expressions should be possible to use.
 
@@ -94,7 +101,7 @@ The user interaction part could look like the content as seen below by starting 
 
 * The area "_Used tokens_" would show the user given tokens which are triggered by pressing the buttons found in the "_RegEx token_" area
 
-* 🅱️ utton "_Literal string_"
+* 🅱️ utton "_Literal string_" should be used
 * 🅱️ utton "_Or_"
 * 🅱️ utton "_Wildcard character_"
 * 🅱️ utton "_Character line up OPEN_"
@@ -109,6 +116,7 @@ The user interaction part could look like the content as seen below by starting 
 
  
 TODO: Explanation
+
 
 To use the project just download the files and execute "_**index.html**_". Note that all files(folder "_**wiki_images**_" excluded) should be placed in the same folder so that the functionality of the code is guaranteed.
 

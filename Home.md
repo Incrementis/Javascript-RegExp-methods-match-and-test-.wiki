@@ -3,7 +3,7 @@
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript-Repositories">project!</a></sub>
 
 [:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-methods-split-and-join-/wiki)|
-[NEXT PROJECT  :arrow_forward: ](#)
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-implict-binding-of-this-/wiki)
 ***
 Personal Note :bowtie::
 ```
